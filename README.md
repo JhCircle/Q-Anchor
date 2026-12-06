@@ -22,19 +22,20 @@
 ---
 
 ## 🔥 News
-* `2026.05` 🎉 Our [*Query-as-Anchor*](https://arxiv.org/abs/2602.14492) paper has been accepted to KDD 2026 ADS Track! 
+* `2026.05` 🎉 Our [*Query-as-Anchor*](https://arxiv.org/abs/2602.14492) paper has been accepted to **KDD 2026**! 
 
-* `2026.02` 🎉 Our [*Query-as-Anchor*](https://arxiv.org/abs/2602.14492) paper has been released on arXiv — check it out now!  
+* `2026.02` 🎉 Our [**Query-as-Anchor**](https://arxiv.org/abs/2602.14492) paper has been released on arXiv — check it out now! Also, check out our **latest work [How Do Decoder-Only LLMs Perceive Users?](https://arxiv.org/abs/2602.10622)**!  
   > 💻 **Public code demo available now !**
 
 ---
 ## 📚 Citation
 If you find our work useful for your research, please kindly cite our paper as follows:
 ```python
-@article{yuan2026query,
-  title={Query as Anchor: Scenario-Adaptive User Representation via Large Language Model},
+@inproceedings{yuan2026query,
+  title={Query as anchor: Scenario-adaptive user representation via large language model},
   author={Yuan, Jiahao and Xu, Yike and Wen, Jinyong and Wang, Baokun and Gao, Ziyi and Lin, Xiaotong and Liu, Yun and Fu, Xing and Cheng, Yu and Liu, Yongchao and others},
-  journal={arXiv preprint arXiv:2602.14492},
+  booktitle={Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V. 2},
+  pages={8443--8454},
   year={2026}
 }
 
