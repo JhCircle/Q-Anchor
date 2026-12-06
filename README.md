@@ -24,7 +24,7 @@
 ## 🔥 News
 * `2026.05` 🎉 Our [*Query-as-Anchor*](https://arxiv.org/abs/2602.14492) paper has been accepted to **KDD 2026**! 
 
-* `2026.02` 🎉 Our [**Query-as-Anchor**](https://arxiv.org/abs/2602.14492) paper has been released on arXiv — check it out now! Also, check out our **latest work [How Do Decoder-Only LLMs Perceive Users?](https://arxiv.org/abs/2602.10622)**!  
+* `2026.02` 🎉 Our [**Query-as-Anchor**](https://arxiv.org/abs/2602.14492) paper has been released on arXiv — check it out now! Also, check out our **latest work [_How Do Decoder-Only LLMs Perceive Users?_] ([Arxiv](https://arxiv.org/abs/2602.10622) & [Code](https://github.com/JhCircle/Deepfind-GGSM))**!  
   > 💻 **Public code demo available now !**
 
 ---
